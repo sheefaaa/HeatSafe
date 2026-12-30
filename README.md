@@ -58,14 +58,11 @@ EAS prints a build page and, when complete, an artifact URL. Download the `.apk`
 
 For Google Play submission, use the `production` profile, which creates an Android App Bundle (`.aab`) rather than an APK.
 
-## Publish source and APK
+## GitHub source and APK release
 
-Create a **public** GitHub repository named `HeatSafe`, then push the source. Keep build artifacts out of Git history; publish the APK as a GitHub Release asset instead. Example, after GitHub CLI is installed and authenticated:
+Source repository: [github.com/sheefaaa/HeatSafe](https://github.com/sheefaaa/HeatSafe). The source is on the `main` branch. Keep build artifacts out of Git history; upload the APK as a GitHub Release asset instead. After downloading the APK from EAS, open the repository’s **Releases → Draft a new release**, choose a tag such as `v1.0.0`, and attach the `.apk`. If GitHub CLI is installed and authenticated, the same step is:
 
 ```bash
-gh auth login
-gh repo create HeatSafe --public --source=. --remote=origin --push
-# After downloading the EAS APK:
 gh release create v1.0.0 HeatSafe-android.apk --title "HeatSafe 1.0.0" --notes "Android preview APK"
 ```
 
