@@ -87,7 +87,8 @@ Do not commit `node_modules`, `dist`, generated native folders, `.env` files, si
 - **Weather and US AQI:** [Open-Meteo](https://open-meteo.com/)
 - **Nearby public places:** [OpenStreetMap Overpass API](https://overpass-api.de/) (© OpenStreetMap contributors)
 - **Reverse geocoding:** BigDataCloud client API for display only
-- **Profile and check-ins:** on-device AsyncStorage; no account, analytics, or background tracking
+- **Profile and check-ins:** stored on-device with AsyncStorage. This app does not add application-layer encryption, so do not treat it as a secure medical record; device backups or a compromised/unlocked device may expose it. Clear the app’s storage (or uninstall it) to remove local data.
+- **Location:** when GPS permission is granted, coordinates are sent over HTTPS to Open-Meteo (weather/AQI), BigDataCloud (place-name display), and OpenStreetMap Overpass (nearby places). HeatSafe has no app-operated backend, analytics, or background location tracking; those providers still receive their API requests.
 - **Health guidance:** general public-health information, not medical advice
 
 ## Medical disclaimer
