@@ -6,6 +6,12 @@ HeatSafe is an Expo / React Native mobile app that turns local heat and air-qual
 **Platforms:** Android, iOS, and web  
 **Data:** Open-Meteo weather + US AQI, OpenStreetMap nearby public places, optional GPS and reverse geocoding
 
+## Download and install on Android
+
+**[Get the HeatSafe Android APK](https://expo.dev/accounts/sheefaaa/projects/heatsafe/builds/9e7ec0cf-fbd8-4bed-928b-be384ccf88fc)**
+
+Open this link on an Android phone, tap **Install** on the Expo build page, then open the downloaded APK. If Android asks, allow your browser to install unknown apps and retry. On a computer, open the same link and use the build page’s download action, then transfer the APK to your Android device. This is a direct-install preview build, not a Google Play listing.
+
 ## Why HeatSafe
 
 A generic hot-weather alert does not answer: *Is this dangerous for me? Is the air safe? What should I do? Where can I cool down?* HeatSafe combines public weather data with a small, locally stored profile to make these answers easier to act on.
